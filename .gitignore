@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.py[cod]
+*.docx
+*.pdf
+*.txt
+!requirements.txt
+*.report.json
+*.jsonl
+.DS_Store
+Thumbs.db
